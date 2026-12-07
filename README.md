@@ -148,7 +148,7 @@ The `facebook/sam-3d-objects` model is a gated HuggingFace repository (~12 GB). 
 
 - [SAM 3D Objects GitHub](https://github.com/facebookresearch/sam-3d-objects)
 - [Griptape Nodes Documentation](https://docs.griptapenodes.com/)
-- [Griptape Discord](https://discord.gg/griptape)
+- [Griptape Discord](https://discord.com/invite/rpWWNmgGv9)
 
 ## License
 
